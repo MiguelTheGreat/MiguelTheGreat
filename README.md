@@ -29,7 +29,7 @@ I like building software that feels **fast, intentional, and alive** — whether
 | **[IRBY Dental Ledger](https://github.com/MiguelTheGreat/IRBY-Dental-Ledger)** | Local-first, multi-device dental clinic charting & financial ledger featuring a 52-tooth PDA Odontogram, photo dental chart, OCR scanner, and LAN clinic sync (Windows + Android). | `JavaScript` `Python` `C#` `Java` `Docker` |
 | **[UglyFood AI](https://github.com/MiguelTheGreat/uglyfood-web-mobile)** · [Live](https://miguelthegreat.github.io/uglyfood-web-mobile/) | Rescued harvest B2C/B2B marketplace & AI produce grader connecting smallholder farmers with households and commercial kitchens, built with Liquid Glass & Apple HIG spring physics. | `JavaScript` `HTML` `CSS` |
 | **[Stanza.](https://github.com/MiguelTheGreat/stanza-poetry-gallery)** · [Live](https://miguelthegreat.github.io/stanza-poetry-gallery/) | Interactive digital poetry house & exhibition gallery featuring a 3D vinyl/folio shelf, scroll-driven reader, brush-based ink reveal, Web Audio paper rustles, and shareable verse cards. | `JavaScript` `Node.js` `Express` `SQLite` `Web Audio API` |
-| **[Lumina Design System](https://github.com/MiguelTheGreat/lumina-design-system)** | Museum-editorial design system, interactive animation lab, zero-dependency CSS/JS component library, and AI-agent-ready blueprint (`llms.txt`, `tokens.json`, `components.json`). | `HTML` `CSS` `JavaScript` |
+| **[Lumina Design System](https://github.com/MiguelTheGreat/lumina-design-system)** | Museum-editorial design system, interactive animation lab, zero-dependency CSS/JS component library. | `HTML` `CSS` `JavaScript` |
 | **[Edge of Survival](https://github.com/MiguelTheGreat/edge-of-survival)** | 2.5D angled-camera browser game exploring Edge Computing & Edge AI, with procedural Web Audio synthesis and an optional real-time classroom leaderboard. | `TypeScript` `React 19` `Three.js` `Vite` `Tailwind CSS` `Socket.io` `Prisma` |
 
 ---
@@ -58,15 +58,6 @@ I like building software that feels **fast, intentional, and alive** — whether
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
-
-### GitHub Stats
-
-<div align="center">
-
-![MiguelTheGreat's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MiguelTheGreat&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MiguelTheGreat&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
 
 
 <!--
